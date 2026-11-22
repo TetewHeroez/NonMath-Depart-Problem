@@ -1,26 +1,26 @@
 # 📚 NonMath-Depart-Problem
 
-Repositori bank soal, materi ringkasan, dan pembahasan latihan mata kuliah sains dan keteknikan di luar Departemen Matematika, Institut Teknologi Sepuluh Nopember (ITS).
+Archive of problem sets, lecture summaries, and practice exam solutions for non-mathematics science and engineering courses at Institut Teknologi Sepuluh Nopember (ITS).
 
-## 📂 Struktur Repositori
+## 📂 Repository Structure
 
 ```
 NonMath-Depart-Problem/
 └── Fisika/
     └── Fisika Matematika 1/
-        ├── ETS 2025/          # Soal dan pembahasan Evaluasi Tengah Semester
-        ├── Materi ETS/        # Rangkuman materi persiapan ETS
-        └── Quiz 1 2026/       # Arsip quiz dan latihan
+        ├── ETS 2025/          # Midterm Examination (ETS) problems and solutions
+        ├── Materi ETS/        # Midterm study guides and formula summaries
+        └── Quiz 1 2026/       # Quizzes and practice problem sets
 ```
 
-## 🎯 Cakupan Materi
+## 🎯 Topic Coverage
 
-Materi yang tercakup dalam Fisika Matematika meliputi:
-- **Analisis Vektor & Kalkulus Vektor** (Gradien, Divergensi, Curl, Teorema Divergensi & Stokes)
-- **Persamaan Diferensial Parsial & Biasa** dalam aplikasi fisika
-- **Deret Fourier & Transformasi Integral**
-- **Sistem Koordinat Kurvilinear**
+Topics covered in Mathematical Physics include:
+- **Vector Analysis & Calculus** (Gradient, Divergence, Curl, Divergence & Stokes' Theorems)
+- **Ordinary and Partial Differential Equations** with physical applications
+- **Fourier Series & Integral Transforms**
+- **Curvilinear Coordinate Systems**
 
-## 📝 Catatan & Kontribusi
+## 📝 Notes & Academic Use
 
-Dokumen dan naskah ditulis menggunakan **LaTeX** untuk menghasilkan format PDF yang rapi dan standar akademik. Dibuat sebagai arsip belajar dan referensi latihan soal.
+All documents are typeset in **LaTeX** for clean, publication-grade academic formatting. Maintained as a personal study reference and problem-solving repository.
