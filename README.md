@@ -1,26 +1,14 @@
-# 📚 NonMath-Depart-Problem
+﻿# Tutor-Notes
 
-Archive of problem sets, lecture summaries, and practice exam solutions for non-mathematics science and engineering courses at Institut Teknologi Sepuluh Nopember (ITS).
+A personal archive of teaching materials and notes I prepare for my students. The resources support learners with different educational backgrounds, goals, and levels of familiarity with a subject.
 
-## 📂 Repository Structure
+## What you may find here
 
-```
-NonMath-Depart-Problem/
-└── Fisika/
-    └── Fisika Matematika 1/
-        ├── ETS 2025/          # Midterm Examination (ETS) problems and solutions
-        ├── Materi ETS/        # Midterm study guides and formula summaries
-        └── Quiz 1 2026/       # Quizzes and practice problem sets
-```
+- Lesson notes and topic summaries
+- Worked examples and problem sets
+- Practice questions and exam review materials
+- Supporting resources for different courses and learning needs
 
-## 🎯 Topic Coverage
+Materials are organized by subject and course where possible. Some are written in LaTeX or Typst, with PDF versions included when available.
 
-Topics covered in Mathematical Physics include:
-- **Vector Analysis & Calculus** (Gradient, Divergence, Curl, Divergence & Stokes' Theorems)
-- **Ordinary and Partial Differential Equations** with physical applications
-- **Fourier Series & Integral Transforms**
-- **Curvilinear Coordinate Systems**
-
-## 📝 Notes & Academic Use
-
-All documents are typeset in **LaTeX** for clean, publication-grade academic formatting. Maintained as a personal study reference and problem-solving repository.
+This collection grows over time as I teach different students and subjects.
